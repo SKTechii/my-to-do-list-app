@@ -1,0 +1,167 @@
+
+/* General page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #002b3b;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+main {
+  width: 100%;
+  max-width: 860px;
+  padding: 32px;
+  background-color: #003044;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 28px;
+}
+
+/* Input and Add button container */
+.input-container {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Text input */
+.input-container input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 16px;
+  background-color: transparent;
+  border: 1px solid #245064;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Placeholder */
+.input-container input[type="text"]::placeholder {
+  color: rgb(183, 175, 160);
+  opacity: 1;
+  font-size: 16px;
+}
+
+/* Add button */
+.input-container button {
+  height: 48px;
+  padding: 0 28px;
+  background-color: #f4b400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Add button hover */
+.input-container button:hover {
+  background-color: #d99d00;
+}
+
+/* Warning message */
+#warning {
+  display: block;
+  color: #f0444e;
+  margin-top: 10px;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 28px;
+}
+
+/* Individual task */
+li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 65px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #19485a;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  accent-color: #f4b400;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Completed task */
+.completed {
+  text-decoration: line-through;
+  color: #899da7;
+}
+
+/* Delete button */
+li button {
+  margin-left: auto;
+  height: 48px;
+  padding: 0 28px;
+  background-color: #f0444e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Delete button hover */
+li button:hover {
+  background-color: #d92f3a;
+}
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  main {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .input-container {
+    gap: 8px;
+  }
+
+  .input-container button {
+    padding: 0 18px;
+  }
+
+  li {
+    gap: 10px;
+    font-size: 15px;
+  }
+
+  li button {
+    padding: 0 16px;
+    font-size: 14px;
+  }
+}
